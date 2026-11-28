@@ -1,0 +1,6 @@
+aws_region = "ap-south-1"
+project_name = "ha-3tier"
+environment = "dev"
+
+# Set a unique, strong password (at least 8 characters; avoid committing real secrets).
+db_password = "ChangeMe-Use-A-Strong-Secret-123"
